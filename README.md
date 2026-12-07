@@ -5,6 +5,8 @@
 **🌐 Live site:** [sparktools.fun](https://sparktools.fun)  
 **📦 Repo:** [github.com/isavage/sparktools.fun](https://github.com/isavage/sparktools.fun)
 
+<img width="1700" height="714" alt="image" src="https://github.com/user-attachments/assets/07428504-1a91-470a-aacb-aab88ae76118" />
+
 ---
 
 ## ✨ Features
