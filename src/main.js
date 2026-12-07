@@ -391,7 +391,7 @@ function setupTheme() {
     const lbl = $('#theme-label')
     if (lbl) lbl.textContent = theme === 'dark' ? 'Dark Mode' : 'Light Mode'
   }
-  const saved = localStorage.getItem('pantry-theme') || 'dark'
+  const saved = localStorage.getItem('pantry-theme') || 'light'
   document.documentElement.setAttribute('data-theme', saved)
   applyThemeLabel(saved)
 
