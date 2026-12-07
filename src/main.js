@@ -4,7 +4,7 @@ import { categories, tools, quickIds, findToolsForFile } from './lib/registry.js
 import { trackToolUse, renderRecent, setOpenTool } from './lib/recent.js'
 import { pinIcon, isPinned, getPinnedTools, isDefaultPins, wirePinButton, restoreDefaultPins } from './lib/pins.js'
 
-const GITHUB_REPO_URL = 'https://github.com'
+const GITHUB_REPO_URL = 'https://github.com/isavage/sparktools.fun'
 
 let activeCategory = 'all'
 let pendingFile = null
