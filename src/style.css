@@ -41,12 +41,12 @@
   --text-toast: #f8fafc;
 
   /* Accent */
-  --accent: #16a34a;
-  --accent-hover: #15803d;
-  --accent-soft: rgba(22, 163, 74, 0.1);
-  --accent-border: rgba(22, 163, 74, 0.3);
-  --emerald: #059669;
-  --emerald-soft: rgba(5, 150, 105, 0.12);
+  --accent: #4f46e5;
+  --accent-hover: #4338ca;
+  --accent-soft: rgba(79, 70, 229, 0.1);
+  --accent-border: rgba(79, 70, 229, 0.3);
+  --emerald: #10b981;
+  --emerald-soft: rgba(16, 185, 129, 0.12);
 
   /* Shadows */
   --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.06);
@@ -72,7 +72,7 @@
   --cat-pdf: #ef4444;
   --cat-pdf-bg: rgba(239, 68, 68, 0.1);
 
-  --hero-glow: radial-gradient(ellipse 70% 50% at 50% 0%, rgba(22, 163, 74, 0.055), transparent 72%);
+  --hero-glow: radial-gradient(ellipse 70% 50% at 50% 0%, rgba(79, 70, 229, 0.055), transparent 72%);
 }
 
 [data-theme="dark"] {
@@ -96,12 +96,12 @@
   --text-inverse: #15171c;
   --text-toast: #e3e6ee;
 
-  --accent: #4ade80;
-  --accent-hover: #22c55e;
-  --accent-soft: rgba(74, 222, 128, 0.13);
-  --accent-border: rgba(74, 222, 128, 0.28);
-  --emerald: #34d399;
-  --emerald-soft: rgba(52, 211, 153, 0.12);
+  --accent: #7f8ff4;
+  --accent-hover: #6c7ee8;
+  --accent-soft: rgba(127, 143, 244, 0.13);
+  --accent-border: rgba(127, 143, 244, 0.28);
+  --emerald: #5ec299;
+  --emerald-soft: rgba(94, 194, 153, 0.12);
 
   --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.22);
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.24), 0 1px 2px rgba(0, 0, 0, 0.18);
@@ -125,7 +125,7 @@
   --cat-pdf: #f87171;
   --cat-pdf-bg: rgba(248, 113, 113, 0.11);
 
-  --hero-glow: radial-gradient(ellipse 70% 45% at 50% 0%, rgba(74, 222, 128, 0.055), transparent 72%);
+  --hero-glow: radial-gradient(ellipse 70% 45% at 50% 0%, rgba(127, 143, 244, 0.055), transparent 72%);
 }
 
 /* ===== Reset & Base ===== */
@@ -1021,8 +1021,8 @@ body.sidebar-collapsed .mobile-search-btn {
 
 /* ===== Pin / Unpin Button ===== */
 .pin-btn {
-  width: 28px;
-  height: 28px;
+  width: 24px;
+  height: 24px;
   border-radius: var(--radius-xs);
   border: 1px solid var(--border-subtle);
   background: var(--bg-input);
@@ -1049,17 +1049,17 @@ body.sidebar-collapsed .mobile-search-btn {
 }
 .pin-btn.pinned {
   opacity: 1;
-  color: var(--accent);
-  background: var(--accent-soft);
-  border-color: var(--accent-border);
+  color: #d97706;
+  background: rgba(217, 119, 6, 0.12);
+  border-color: rgba(217, 119, 6, 0.3);
 }
 .pin-btn.pinned svg {
   fill: currentColor;
   fill-opacity: 0.2;
 }
 .pin-btn.pinned:hover {
-  background: var(--accent-soft);
-  border-color: var(--accent);
+  background: rgba(217, 119, 6, 0.15);
+  border-color: #d97706;
 }
 
 /* ===== Tool Grid & Cards ===== */
