@@ -87,45 +87,45 @@
 }
 
 [data-theme="dark"] {
-  --bg-page: #0a0a0a;
-  --bg-sidebar: #0e0e0e;
-  --bg-topbar: rgba(10, 10, 10, 0.85);
-  --bg-card: #141414;
-  --bg-card-hover: #191919;
-  --bg-elevated: #1d1d1d;
-  --bg-input: #191919;
-  --bg-sunk: #191919;
-  --bg-modal: #141414;
-  --bg-toast: #1d1d1d;
+  --bg-page: #18181a;
+  --bg-sidebar: #141416;
+  --bg-topbar: rgba(24, 24, 26, 0.88);
+  --bg-card: #202023;
+  --bg-card-hover: #27272b;
+  --bg-elevated: #2a2a2e;
+  --bg-input: #1b1b1e;
+  --bg-sunk: #1a1a1c;
+  --bg-modal: #202023;
+  --bg-toast: #2c2c31;
 
-  --border-subtle: #1e1e1e;
-  --border-medium: #262626;
-  --border-strong: rgba(255, 255, 255, 0.16);
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-medium: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.18);
 
-  --text-primary: #fcfcfc;
-  --text-secondary: rgba(255, 255, 255, 0.78);
-  --text-muted: rgba(255, 255, 255, 0.56);
-  --text-inverse: #0a0a0a;
-  --text-toast: #fcfcfc;
+  --text-primary: #e4e4e7;
+  --text-secondary: #b4b4bc;
+  --text-muted: #8a8a94;
+  --text-inverse: #18181a;
+  --text-toast: #e4e4e7;
 
   --accent: #ee5f00;
   --accent-hover: #ff6e14;
   --accent-link: #ff9a52;
-  --accent-soft: rgba(238, 95, 0, 0.16);
-  --accent-border: rgba(238, 95, 0, 0.36);
+  --accent-soft: rgba(238, 95, 0, 0.14);
+  --accent-border: rgba(238, 95, 0, 0.34);
   --emerald: #34d399;
   --emerald-soft: rgba(52, 211, 153, 0.12);
 
-  --cta-bg: #000000;
-  --cta-text: #fcfcfc;
+  --cta-bg: #18181a;
+  --cta-text: #ececef;
 
-  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.4);
-  --shadow-sm: 0 0 0 1px rgba(255, 255, 255, 0.08);
-  --shadow-md: 0 10px 28px -6px rgba(0, 0, 0, 0.55);
-  --shadow-lg: 0 24px 54px -12px rgba(0, 0, 0, 0.72);
-  --tag-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 8px 8px rgba(0, 0, 0, 0.3);
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  --shadow-md: 0 10px 28px -6px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 24px 54px -12px rgba(0, 0, 0, 0.55);
+  --tag-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 6px 10px rgba(0, 0, 0, 0.22);
   --btn-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1);
-  --inset-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --inset-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.05);
   --card-sheen: none;
 
   --cat-images: #ff9a52;
@@ -153,11 +153,11 @@
 
 html {
   scroll-behavior: smooth;
-  color-scheme: dark;
+  color-scheme: light;
   background-color: var(--bg-page);
 }
-[data-theme="light"] {
-  color-scheme: light;
+[data-theme="dark"] {
+  color-scheme: dark;
 }
 
 body {
@@ -656,13 +656,13 @@ body.sidebar-collapsed .mobile-search-btn {
 
 [data-theme="dark"] .hero-card {
   background:
-    radial-gradient(90% 62% at 50% 100%, rgba(238, 95, 0, 0.25) 0%, rgba(223, 79, 0, 0.08) 48%, transparent 72%),
-    radial-gradient(70% 42% at 50% 0%, rgba(255, 255, 255, 0.05) 0%, transparent 70%),
-    linear-gradient(#101012 0%, #08080a 100%);
+    radial-gradient(90% 62% at 50% 100%, rgba(238, 95, 0, 0.16) 0%, rgba(223, 79, 0, 0.05) 48%, transparent 72%),
+    radial-gradient(70% 42% at 50% 0%, rgba(255, 255, 255, 0.03) 0%, transparent 70%),
+    linear-gradient(#212124 0%, #1a1a1d 100%);
   border: 0;
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.14),
-    inset 0 0 0 1px rgba(255, 255, 255, 0.07);
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.08);
 }
 
 .hero-eyebrow {
@@ -716,8 +716,8 @@ body.sidebar-collapsed .mobile-search-btn {
   transition: box-shadow var(--transition), transform var(--transition);
 }
 [data-theme="dark"] .hero-drop {
-  background: rgba(0, 0, 0, 0.32);
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12);
 }
 
 .hero-drop-inner {
@@ -2077,7 +2077,7 @@ input[type="range"]::-webkit-slider-thumb:hover {
   align-items: center;
   justify-content: center;
   gap: 12px;
-  background: rgba(10, 10, 10, 0.75);
+  background: rgba(24, 24, 26, 0.78);
   backdrop-filter: blur(4px);
   border-radius: var(--radius-lg);
   z-index: 10;
